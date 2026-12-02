@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'"
+    />
+    <title>AI Agent Governance Registry — Local Interactive Showcase</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Primary Governance Navigation">
+        <div class="brand">
+          <div class="brand-badge" aria-hidden="true">AG</div>
+          <div class="brand-text">
+            <div class="brand-title">AI Agent Governance</div>
+            <div class="brand-subtitle">REGISTRY SHOWCASE</div>
+          </div>
+        </div>
+
+        <div class="suite-meta">ENTERPRISE AI LEADERSHIP SUITE · LOCAL</div>
+
+        <nav class="nav-list" id="nav-list">
+          <div class="nav-section-label">PLATFORM &amp; MAP</div>
+          <button type="button" class="nav-item active" data-view="systems">
+            Connected Systems Map
+          </button>
+
+          <div class="nav-section-label">REGISTRY</div>
+          <button type="button" class="nav-item" data-view="inventory">
+            Agent Inventory &amp; Lifecycle
+          </button>
+          <button type="button" class="nav-item" data-view="approvals">
+            Human Approval Gates
+            <span class="nav-count" id="nav-pending-count">0</span>
+          </button>
+
+          <div class="nav-section-label">GOVERNANCE &amp; SECURITY</div>
+          <button type="button" class="nav-item" data-view="validator">
+            Schema &amp; Policy Validator
+          </button>
+          <button type="button" class="nav-item" data-view="audit">
+            Audit &amp; Escalation Ledger
+          </button>
+        </nav>
+
+        <div class="sidebar-footer">
+          <div class="avatar" aria-hidden="true">JF</div>
+          <div>
+            <div class="owner-name">J. Franco</div>
+            <div class="owner-role">CISO · AI Governance Lead</div>
+          </div>
+        </div>
+      </aside>
+
+      <div class="main-column">
+        <header class="topbar">
+          <div class="breadcrumb" id="topbar-breadcrumb">
+            GOVERNANCE / <strong>Connected Systems Map</strong>
+          </div>
+
+          <div class="search-wrap">
+            <label for="global-search" class="sr-only">Search agents, systems, owners</label>
+            <input
+              id="global-search"
+              type="search"
+              placeholder="Search agents, systems, owners..."
+              autocomplete="off"
+            />
+          </div>
+
+          <div class="topbar-badges">
+            <span class="demo-pill" id="demo-mode-pill">Demo Mode · Synthetic Data</span>
+            <button type="button" class="btn-secondary" id="reset-demo-btn">Reset State</button>
+          </div>
+        </header>
+
+        <div class="scope-banner" role="note">
+          <strong>Local-First Synthetic Showcase:</strong> Deterministic in-memory governance registry
+          and schema validator. No production IAM, live enterprise credentials, or real-money billing.
+        </div>
+
+        <main class="content" id="main-content">
+          <section class="view-header">
+            <div>
+              <div class="eyebrow" id="view-eyebrow">PLATFORM</div>
+              <h1 id="view-title">Connected Systems Map</h1>
+              <p class="view-description" id="view-description">
+                Systems connected to AI agents — criticality, permission exposure, and domain dependencies.
+              </p>
+            </div>
+            <div class="header-actions" id="header-actions">
+              <span class="compliance-badge" id="compliance-badge">Policy Score: --%</span>
+            </div>
+          </section>
+
+          <section class="kpi-grid" id="kpi-grid" aria-label="Governance Key Performance Indicators"></section>
+
+          <section id="view-container" class="view-container" aria-live="polite"></section>
+        </main>
+      </div>
+    </div>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
