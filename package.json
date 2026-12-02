@@ -1,0 +1,36 @@
+{
+  "name": "ai-agent-governance-registry-showcase",
+  "version": "1.0.0",
+  "description": "Local-first interactive AI Agent Governance Registry showcase, deterministic risk & HITL gate engine, and zero-dependency governance schema validator CLI.",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "governance-registry": "./src/cli.mjs"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "validate": "node src/cli.mjs validate data/registry-seed.json",
+    "summary": "node src/cli.mjs summary data/registry-seed.json --json",
+    "lint": "node scripts/lint.mjs",
+    "typecheck": "node scripts/typecheck.mjs",
+    "audit:security": "node scripts/security-audit.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "verify:all": "npm run lint && npm run typecheck && npm run audit:security && npm run build && npm test"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "keywords": [
+    "ai-governance",
+    "agent-registry",
+    "human-in-the-loop",
+    "risk-classification",
+    "policy-validator",
+    "showcase"
+  ],
+  "author": "Jovan Franco",
+  "license": "UNLICENSED"
+}
